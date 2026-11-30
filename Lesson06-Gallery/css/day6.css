@@ -32,7 +32,7 @@
 }
 /* STEP 3 ▸ Give .tile-featured grid-column: span 2, so the first game takes
    two columns instead of one. */
-.tile-feature {
+.tile-featured {
    display: grid;
    grid-column: span 2;
 }
@@ -48,18 +48,21 @@
    or more, overflow: hidden so the picture's corners are cut too, and a box-shadow. */
 .tile {
    display: grid;
-   background-color: aqua;
+   background-color: rgb(0, 0, 0);
    border-radius: 10px;
    overflow: hidden;
 }
 /* STEP 6 ▸ The caption: give .tile-caption padding of 8px or more. Then colour
    .tile-caption h3 and .tile-genre so both are easy to read on your tile
    (contrast 4.5 or more, as on day 2). Set the h3's margin to 0. */
-.title-caption {
-   display: grid;
-   padding: 10px;
+.tile-caption {
+    padding: 12px 16px;
 }
-.tile-caption h3, .tile-genre {
-   display: grid;
-   background-color: aliceblue;
+.tile-caption h3 {
+    margin: 0;
+    color: var(--primary);
+}
+.tile-genre {
+    margin: 4px 0 0;
+    color: #d1d9e1;
 }
