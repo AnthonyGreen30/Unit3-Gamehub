@@ -20,20 +20,13 @@
    translate: 0 24px. In to, set opacity: 1 and translate: 0 0.
    Use translate, not transform, so day 4's hover lift still works. */
 @keyframes rise {
-  from {
-    opacity: 0;
-    translate: 0 24px;
-  }
-  to {
-    opacity: 1;
-    translate: 0 0;
-  }
+  from {opacity: 0; translate: 0 24px;}
+  to {opacity: 1; translate: 0 0;}
 }
 /* STEP 2 ▸ Give .hero-content animation: rise 0.8s ease-out both;
    so the hero rises in when the page loads. */
 .hero-content {
-  animation:
-    rise 0.8s ease-out both;
+  animation: rise 0.8s ease-out both;
 }
 /* STEP 3 ▸ Give .card animation: rise 0.6s ease-out both;
    Then hover a card: it must still lift (day 4). */
@@ -53,13 +46,10 @@
    Give .btn-primary animation: pulse 2s ease-in-out infinite;
    Use scale, not transform, so day 4's hover still works. */
 @keyframes pulse {
-  50% {
-    scale: 1.05;
-  }
+  50% {scale: 1.05;}
 }
 .btn-primary {
-  animation:
-    pulse 2s ease-in-out infinite;
+  animation: pulse 2s ease-in-out infinite;
 }
 /* STEP 6 ▸ LAST in this file, keep it at the bottom:
    @media (prefers-reduced-motion: reduce) { ... }
@@ -70,7 +60,6 @@
   (prefers-reduced-motion: reduce) {
   .hero-content,
   .card,
-  .btn-primary {
-    animation: none;
-  }
+  .btn-primary {animation: none;
 }
+  }
