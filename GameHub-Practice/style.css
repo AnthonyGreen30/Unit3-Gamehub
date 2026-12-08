@@ -13,5 +13,17 @@ header, main {
 
 /* Add your own event-board styles below. */
 .event {
+  border: 5px solid;
+  padding: 20px;
+  margin: 5px;
+  background-color: aqua;
+  flex: 1 250px;
+}
+.events {
   display: flex;
+  flex-wrap: wrap;
+}
+.special {
+  border: 10px solid;
+  background: linear-gradient(rgb(255, 26, 26),orange)
 }
